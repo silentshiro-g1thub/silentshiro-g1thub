@@ -18,11 +18,7 @@ I'm an **AI-native engineer** based in the Philippines, interested in the inters
 
 My interests go beyond software development. I'm fascinated by **artificial intelligence**, **computer science**, **mathematics**, **scientific research**, and **engineering**. I also enjoy **game development**, **systems architecture**, **writing**, **filmmaking**, and exploring ideas across different disciplines. I like connecting concepts that might not seem related at first.
 
-I gravitate toward problems that challenge how systems behave in real-world conditions. This curiosity has shaped projects like **CrewSignal**, an offline-first application for Windows and Android, **ApruBa**, a room booking system built around PostgreSQL, and **Oathbound**, a multiplayer game I'm developing with Godot.
-
 Currently, I'm strengthening my foundations through **CS50: Introduction to Computer Science** and the **University of Helsinki's Java Programming MOOC**. I enjoy experimenting with new technologies, learning by building, and using AI as a tool to expand what I can create without losing sight of the fundamentals.
-
-I'm still exploring, learning, and figuring things out. I don't particularly want to limit myself to one discipline. I'd rather keep asking questions, connecting ideas, and building things that matter.
 
 **Always curious. Always building.**
 
