@@ -14,11 +14,16 @@
 
 I’m an **AI-native engineer** based in the **Philippines**. I build offline-first apps for Windows and Android, work on the database rules that keep room bookings consistent, and make multiplayer games in Godot.
 
-## Languages
+Languages
+<img height="42" alt="TypeScript, JavaScript, Python, Rust, C, and Java" src="https://skillicons.dev/icons?i=ts,js,py,rust,c,java">
 
-<img height="42" alt="TypeScript, JavaScript, Rust, and Java" src="https://skillicons.dev/icons?i=ts,js,rust,java">
+TypeScript · JavaScript · Python · Rust · C · Java · PL/pgSQL · GDScript
 
-TypeScript · JavaScript · Rust · Java · PL/pgSQL · GDScript
+Currently Learning
+
+<img height="42" alt="C++ and C#" src="https://skillicons.dev/icons?i=cpp,cs">
+
+C++ · C# · Objective-C · Objective-C++
 
 ## Tools I work with
 
