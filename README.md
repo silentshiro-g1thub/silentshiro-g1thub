@@ -16,7 +16,7 @@ hey, i'm k-balite.
 
 I'm an **AI-native engineer** based in the Philippines, interested in the intersection of software, engineering, and the real world. I enjoy understanding how things work, exploring how they could work better, and turning ideas into things I can actually build.
 
-My interests go beyond software development. I'm fascinated by **artificial intelligence, computer science, mathematics, scientific research, and engineering. I also enjoy game development, systems architecture, writing, filmmaking*, and exploring ideas across different disciplines. I like connecting concepts that might not seem related at first.
+My interests go beyond software development. I'm fascinated by **artificial intelligence**, **computer science**, **mathematics**, **scientific research**, and **engineering**. I also enjoy **game development**, **systems architecture**, **writing**, **filmmaking**, and exploring ideas across different disciplines. I like connecting concepts that might not seem related at first.
 
 I gravitate toward problems that challenge how systems behave in real-world conditions. This curiosity has shaped projects like **CrewSignal**, an offline-first application for Windows and Android, **ApruBa**, a room booking system built around PostgreSQL, and **Oathbound**, a multiplayer game I'm developing with Godot.
 
