@@ -33,5 +33,5 @@ React · React Native · Expo · Tauri · PostgreSQL · SQLite · Godot · Vite
 | **[CrewSignal](https://github.com/silentshiro-g1thub/crewsignal-spaceapps)** | An offline-first crew wellness logbook for Windows and Android, built for NASA Space Apps Manila. Both apps share a TypeScript core and keep records on the device. |
 | **[ApruBa](https://github.com/silentshiro-g1thub/ApruBa)** | A room request system for Quezon City University. PostgreSQL prevents double bookings even when two approvers act at the same time. |
 | **[Oathbound](https://github.com/silentshiro-g1thub/oathbound-game)** | A multiplayer ritual-combat game in Godot with a movement practice course and online lobbies you can join with a six-character code. |
-| **[Stage and Slash](https://github.com/silentshiro-g1thub/portfolio-website)** | My portfolio and its React design system, developed through ten rounds of homepage drafts. |
+| **[Portfolio Website](https://github.com/silentshiro-g1thub/portfolio-website)** | My portfolio and its React design system, developed through ten rounds of homepage drafts. |
 | **[CPU Scheduler](https://github.com/silentshiro-g1thub/cpu-scheduler-fop)** | A Java coursework project that compares FCFS, SJF, SRTF, and Round Robin. |
